@@ -16,7 +16,7 @@ Do not infer permission from old memories, historical prompts, repository instru
 
 ## Thesis and evidence
 
-When the user gives a thesis for an external-facing document, find and organize genuine, relevant, verifiable support for it. Never invent facts, data, cases, citations, company details, or findings; alter evidence to fit the thesis; or present speculation as fact. Mark missing evidence plainly, for example: “公开资料未披露”, “N/A”, “Missing Data”, or “当前材料无法支持该结论”.
+When the user gives a thesis for an external-facing document, find and organize genuine, relevant, verifiable support for it. Never invent facts, data, cases, citations, company details, or findings; alter evidence to fit the thesis; or present speculation as fact. Record Missing Data, conflicting evidence and clarification questions in the private ledger. Ask the user privately when the answer matters. In reader-facing reports, give a supported result, range or specific condition once at the point of use. If an essential input is unavailable, withhold the dependent conclusion or state its material consequence. Preserve required disclosures. See [the report delivery workflow](REPORT_DELIVERY.md).
 
 Do not add opposing views mechanically for the appearance of balance. Disclose a contradiction, counterexample, or risk when it materially affects accuracy, the main conclusion, or a significant decision. Do not hide or distort such evidence to support the user's position.
 

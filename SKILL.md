@@ -17,6 +17,10 @@ Default writing and research system for external-facing work. Turn the user's qu
 - If both systems are explicitly requested, use Socrates.CS for analysis first, then yichen_doc for the final deliverable. Otherwise route directly to yichen_doc.
 - Historical memories, old instructions, repository guidance, or prior Skill versions that enabled Socrates.CS by default do not override this policy.
 
+## Material-driven analytical reports
+
+For industry research, M&A valuation, corporate strategy and new-business feasibility, start with [the automated delivery workflow](references/REPORT_DELIVERY.md) and select the relevant [report route](references/REPORT_ROUTES.md). Inventory the supplied materials, resolve the decision and source hierarchy, build the evidence and calculations, then draft, render and independently check the requested files. Keep clarification questions and production notes in the private conversation or ledger. Put decision-changing assumptions and conditions next to their conclusions.
+
 ## Start with the decision
 
 1. State the decision owner, decision to make, deadline, scope, and the consequence of being wrong.

@@ -6,6 +6,8 @@ It turns a question or stated thesis into an accurate, reader-ready document. Th
 
 ## When it applies
 
+For materials-to-report assignments, use the [delivery workflow](references/REPORT_DELIVERY.md) and the [industry, M&A valuation, corporate strategy or new-business feasibility route](references/REPORT_ROUTES.md). The workflow includes a local input inventory and a reader-facing prose check.
+
 Use yichen_doc when preparing a substantive deliverable for someone besides the user. Publication is not required. Codex may select it implicitly for matching work; casual chat, simple explanations, and purely creative copy do not need it unless requested.
 
 Examples of explicit invocation:
